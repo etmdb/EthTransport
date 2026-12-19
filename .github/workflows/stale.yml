@@ -1,0 +1,18 @@
+---
+# Weekly stale check. Flags only issues; pull requests (including Renovate and
+# Dependabot) are never touched. Logic lives in etmdb/actions.
+name: Stale issues
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  stale:
+    uses: etmdb/actions/.github/workflows/stale.yml@main
+    permissions:
+      issues: write
+      pull-requests: write
