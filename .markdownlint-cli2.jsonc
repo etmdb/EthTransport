@@ -1,0 +1,14 @@
+{
+  // Same base as etmdb/etmdb. MD013 (80-char lines) and MD060 (table
+  // alignment) are style noise for prose and URLs. MD033 (inline HTML) and
+  // MD041 (first line must be an H1) are off because the README opens with
+  // the usual centred logo and badge block, which needs HTML.
+  // Everything else stays on default.
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD033": false,
+    "MD041": false,
+    "MD060": false
+  }
+}
