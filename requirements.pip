@@ -16,7 +16,7 @@ graphene==2.1.9
 graphene-django==2.16.0
 graphql-core==2.3.2
 graphql-relay==0.5.0
-gunicorn==19.10.0
+gunicorn==27.0.1
 idna==3.22
 iso8601==0.1.16
 itypes==1.2.0
