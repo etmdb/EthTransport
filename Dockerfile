@@ -1,6 +1,6 @@
 # Version: 1.0
 # Dockerfile
-FROM python:3.15.2
+FROM python:3.15.3
 MAINTAINER Dawit Nida <dchonch@gmail.com>
 
 ENV PYTHONUNBUFFERED 1

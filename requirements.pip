@@ -1,6 +1,6 @@
 aniso8601==3.0.2
 certifi==2026.11.20
-chardet==7.7.0
+chardet==7.8.0
 coreapi==2.3.3
 coreschema==0.0.4
 django>=1.11.28
